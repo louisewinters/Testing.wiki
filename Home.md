@@ -36,7 +36,6 @@ uses no GPIO pins
 
 #### Alphasense analog front-end for electrochemical and photoionisation sensors
   * 2/3/4 way
-  * Optical particle counter N2/N3/R1
   * Electrochems: CO, NO, NO2, H2S, O3, SO2
   * PID-AH for generalised VOC detection
 
