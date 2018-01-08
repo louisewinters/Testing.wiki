@@ -43,5 +43,5 @@ uses no GPIO pins
 #### Host interface
   * Analog electronic interface (link)
 
-[Alphasense datasheet for Analog Front-end](http://www.alphasense.com/WEB1213/wp-content/uploads/2015/11/AFE.pdf)
+[Alphasense datasheet for Analog Front-end board](http://www.alphasense.com/WEB1213/wp-content/uploads/2015/11/AFE.pdf)
 
