@@ -18,7 +18,7 @@ uses no GPIO pins
 
 ### Digital Front End for BeagleBone
 
-![South Coast Science Beagle Bone Digital Front End Board](https://github.com/louisewinters/Testing/blob/master/Images/Alpha%20Pi%20Eng.jpg "South Coast Science Beagle Bone Digital Front End Board"
+![South Coast Science Beagle Bone Digital Front End Board](https://github.com/louisewinters/Testing/blob/master/Images/Alpha%20Pi%20Eng.jpg "South Coast Science Beagle Bone Digital Front End Board")
 
 #### Interface board between Beaglebone and environmental sensors
    * Alphasense 4 way AFE
