@@ -1,6 +1,6 @@
 ### Digital Front End for Raspberry Pi
 
-![South Coast Science Raspberry Pi Digital Front End Board](https://github.com/louisewinters/Testing/blob/master/Images/Alpha%20BB%20Eng.jpg)
+![alt text](https://github.com/louisewinters/Testing/blob/master/Images/Alpha%20BB%20Eng.jpg "South Coast Science Raspberry Pi Digital Front End Board")
 
 #### Interface board between Raspberry Pi and the environmental sensors
    * Alphasense 2/3/4 way analogue front end
@@ -18,7 +18,7 @@ uses no GPIO pins
 
 ### Digital Front End for BeagleBone
 
-![South Coast Science Beagle Bone Digital Front End Board](https://github.com/louisewinters/Testing/blob/master/Images/Alpha%20Pi%20Eng.jpg)
+![South Coast Science Beagle Bone Digital Front End Board](https://github.com/louisewinters/Testing/blob/master/Images/Alpha%20Pi%20Eng.jpg "South Coast Science Beagle Bone Digital Front End Board"
 
 #### Interface board between Beaglebone and environmental sensors
    * Alphasense 4 way AFE
