@@ -1,6 +1,6 @@
 ### Digital Front End for Raspberry Pi
 
-[alt text](github.com/louisewinters/Testing/Images/Alpha Pi Eng.jpg "South Coast Science Raspberry Pi Digital Front End Board)
+![alt text](github.com/louisewinters/Testing/Images/Alpha Pi Eng.jpg "South Coast Science Raspberry Pi Digital Front End Board")
 
 #### Interface board between Raspberry Pi and the environmental sensors
    * Alphasense 2/3/4 way analogue front end
