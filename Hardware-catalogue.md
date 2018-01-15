@@ -2,7 +2,7 @@
 
 ![alt text](https://github.com/louisewinters/Testing/blob/master/Images/Alpha%20BB%20Eng.jpg "South Coast Science Raspberry Pi Digital Front End Board")
 
-#### Interface board between Raspberry Pi and the environmental sensors
+#### Interface board between Raspberry Pi and environmental sensors
    * Alphasense 2/3/4 way analogue front end
    * Alphasense OPC-N2/N3/R1
    * Alphasense SPI NDIR board
@@ -21,7 +21,7 @@ uses no GPIO pins
 ![South Coast Science Beagle Bone Digital Front End Board](https://github.com/louisewinters/Testing/blob/master/Images/Alpha%20Pi%20Eng.jpg "South Coast Science Beagle Bone Digital Front End Board")
 
 #### Interface board between Beaglebone and environmental sensors
-   * Alphasense 4 way AFE
+   * Alphasense 4 way analogue front end
    * Alphasense OPC-N2, N3, R1
    * Alphasense SPI NDIR board
    * South Coast Science Sensirion open-to-air T/rH sensor  
