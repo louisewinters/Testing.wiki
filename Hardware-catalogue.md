@@ -51,3 +51,19 @@ uses no GPIO pins
   * Analog electronic interface (link)
 
 [Alphasense datasheet for Analog Front-end board](http://www.alphasense.com/WEB1213/wp-content/uploads/2015/11/AFE.pdf)
+
+---
+Cell modem (2G) for BBE
+
+SHT in A4 pot for BBE DFE
+
+SHT in A4 pot for BBE DFE
+
+NDIR board for BBE DFE
+
+PSU board for BBE DFE
+
+Alphasense OPC (N2 / N3 / R1)
+
+Alphasense AFE (2 / 3 / 4 / 3+PID)
+
